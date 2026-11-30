@@ -1,0 +1,77 @@
+ * {
+  margin: 0;       /*Space around element*/
+  padding: 0;
+  font-family: "Lucida handwriting", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: #3faebf;
+  background-image: linear-gradient(100deg, #175098 0%, #73fbfd 0%, #7e92fa 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #000;
+  padding: 25px;   /*Place btw element,Thickness of box*/
+  width: 400px;   /*Wideness   350px*/
+  border-radius: 40px;    /*Curving of da edge of da box    10px*/
+}
+
+.calc-input {
+  margin-bottom: 20px;
+  padding-left: 5px;
+}
+
+.calc-input p {
+  width: 100%;
+  font-size: 3.5rem;
+  text-align: end;
+  background: transparent;  /*BG of the Input*/
+  color: #ffffff;   /*Colour of Input; the no. been typed into da calc*/
+  border: none;
+  outline: none;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+button {
+  background: #3d425e;
+  color: #fff;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 70%;
+  cursor: pointer;
+  height: 65px;
+  width: 65px;
+}
+
+button:active,     /*Comma is very important, if removed code fails*/
+button:focus {
+  filter: brightness(190%);
+}
+
+.calc-keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-row-gap: 15px;   /*Gaps Horizontally*/
+  grid-column-gap: 10px;  /*Gaps Vertically*/
+}
+
+.Zero {
+  grid-column: span 2;  /*Longness*/
+  width: 100%;  /*Wideness*/
+  border-radius: 40px;   /*Roundness*/
+}
+
+.operations {
+  background: #0e5889;
+}
+
+.Eh {        /*AC, DEL, %*/
+  background: #b7c8df;
+  color: #000;
+}
